@@ -1,0 +1,21 @@
+{
+  "name": "fixcellgt-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "Chatbot WhatsApp para FixCellGt con Claude IA",
+  "main": "fixcellgt-whatsapp-bot.js",
+  "scripts": {
+    "start": "node fixcellgt-whatsapp-bot.js",
+    "dev": "nodemon fixcellgt-whatsapp-bot.js"
+  },
+  "keywords": ["whatsapp", "chatbot", "claude", "fixcellgt"],
+  "author": "Luis Pedro - FixCellGt",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0",
+    "@anthropic-ai/sdk": "^0.24.0"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
